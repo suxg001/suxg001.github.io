@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Store — Free Geek freezzz</title>
+<meta name="description" content="Products shipped by one human plus an AI army: 240 app source bundle, Morph AI, AI beginner course, and custom development.">
+<style>
+  :root{
+    --bg:#f6f4ec; --card:#fffdf8; --ink:#191713; --muted:#6b675c;
+    --green:#0e7a4c; --green-bright:#14965e; --pill:#e3efe4; --line:#e2ddcf;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    line-height:1.55;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+  header{border-bottom:1px solid var(--line);background:rgba(246,244,236,.9)}
+  .nav{display:flex;align-items:center;gap:28px;height:64px}
+  .logo{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-weight:700;font-size:17px}
+  .logo b{color:var(--green)}
+  .nav nav{display:flex;gap:22px;margin-left:auto;
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:14px;color:var(--muted)}
+  .nav nav a:hover{color:var(--ink)}
+  .nav nav a.active{color:var(--green);background:var(--pill);padding:6px 14px;border-radius:8px}
+  @media(max-width:640px){.nav nav a:not(.active){display:none}}
+
+  .hero{text-align:center;padding:72px 24px 40px;
+    background:radial-gradient(ellipse 70% 90% at 50% 0%,#dceadd 0%,transparent 70%)}
+  .badge{display:inline-block;background:var(--card);border:1px solid var(--line);
+    border-radius:999px;padding:8px 18px;font-size:14px;color:var(--muted)}
+  .badge i{color:var(--green-bright);font-style:normal}
+  h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(40px,6.5vw,68px);
+    line-height:1.08;font-weight:700;letter-spacing:-.01em;margin:28px 0 18px}
+  h1 em{color:var(--green-bright);font-style:italic}
+  .hero p{color:var(--muted);font-size:18px;max-width:620px;margin:0 auto}
+
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:22px;padding:36px 0 12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;
+    padding:28px 26px;display:flex;flex-direction:column}
+  .tag{align-self:flex-start;background:var(--pill);color:var(--green);
+    font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;
+    letter-spacing:.1em;padding:5px 12px;border-radius:999px;margin-bottom:18px;white-space:nowrap}
+  .card h2{font-size:24px;line-height:1.2;margin-bottom:10px}
+  .card .hook{font-weight:600;margin-bottom:10px}
+  .card .desc{color:var(--muted);font-size:15px;flex:1}
+  .price{font-family:Georgia,"Times New Roman",serif;font-size:34px;font-weight:700;
+    margin:22px 0 4px}
+  .price small{font-size:14px;color:var(--muted);font-family:inherit;font-weight:400}
+  .note{font-size:13px;color:var(--muted);margin-bottom:16px;min-height:20px}
+  .btn{display:block;text-align:center;background:var(--green);color:#fff;
+    font-weight:600;padding:13px 18px;border-radius:12px}
+  .btn:hover{background:var(--green-bright)}
+  .btn.ghost{background:transparent;color:var(--green);border:1.5px solid var(--green)}
+  .btn.ghost:hover{background:var(--pill)}
+
+  .how{margin:44px 0 8px;background:var(--card);border:1px solid var(--line);
+    border-radius:20px;padding:30px 32px}
+  .how h3{font-family:Georgia,"Times New Roman",serif;font-size:26px;margin-bottom:10px}
+  .how p{color:var(--muted);max-width:760px}
+  .how a{color:var(--green);font-weight:600}
+
+  footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 40px;
+    color:var(--muted);font-size:14px;display:flex;flex-wrap:wrap;gap:12px 28px}
+  footer a{color:var(--green);font-weight:600}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="https://freezzz.xyz">Free Geek<b>.freezzz</b></a>
+    <nav>
+      <a href="https://freezzz.xyz">Home</a>
+      <a href="https://freezzz.xyz">Portfolio</a>
+      <a href="https://freezzz.xyz">Pricing</a>
+      <a class="active" href="#">Store</a>
+      <a href="mailto:hello@freezzz.xyz">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <span class="badge"><i>●</i> Free Geek freezzz · One-Person Company</span>
+  <h1>Not slides. <em>Shipped &amp; selling.</em></h1>
+  <p>Every product here is live and operating — built, shipped and sold by one human plus an AI army.</p>
+</section>
+
+<main class="wrap">
+  <div class="grid">
+
+    <article class="card">
+      <span class="tag">SOURCE CODE · 240 APPS</span>
+      <h2>240 App Source Bundle</h2>
+      <p class="hook">240 production-ready apps. One bundle, yours forever.</p>
+      <p class="desc">Utility, productivity and lifestyle apps — reskin and ship, deliver client work faster, or study real full-stack code.</p>
+      <div class="price">$99 <small>one-time</small></div>
+      <p class="note">Card checkout is being set up — order by email for now.</p>
+      <a class="btn" href="mailto:hello@freezzz.xyz?subject=Order%3A%20240%20App%20Source%20Bundle%20(%2499)">Email to order</a>
+    </article>
+
+    <article class="card">
+      <span class="tag">IOS APP · LIVE &amp; PAID</span>
+      <h2>Morph AI</h2>
+      <p class="hook">Your voice, morphed into anyone — in seconds.</p>
+      <p class="desc">AI voice changer + text-to-speech, live on the App Store with paying users. Built, shipped and promoted solo.</p>
+      <div class="price">Free <small>with in-app purchases</small></div>
+      <p class="note">Available worldwide on iOS.</p>
+      <a class="btn" href="https://apps.apple.com/app/id6805730525">Get it on the App Store</a>
+    </article>
+
+    <article class="card">
+      <span class="tag">AUDIO COURSE · 中文</span>
+      <h2>AI Beginner Course</h2>
+      <p class="hook">11 short audio lessons + 62 ready-to-use prompts.</p>
+      <p class="desc">A zero-to-one AI starter course in Chinese: 3–4 minutes per lesson, about 36 minutes total, with a prompt pack included.</p>
+      <div class="price">¥9.9 <small>one-time</small></div>
+      <p class="note">Sold on Xianyu (闲鱼) with instant delivery.</p>
+      <a class="btn" href="https://www.goofish.com/item?id=1109990773418">Buy on Xianyu</a>
+    </article>
+
+    <article class="card">
+      <span class="tag">CUSTOM DEVELOPMENT</span>
+      <h2>Build With Me</h2>
+      <p class="hook">One human. An AI army. A whole team's output.</p>
+      <p class="desc">Apps, AI products and automation, shipped at solo-founder speed. Tell me what you're building and I'll reply within 24 hours.</p>
+      <div class="price">$1,999+ <small>per project</small></div>
+      <p class="note">Launch, MVP and AI product tiers available.</p>
+      <a class="btn ghost" href="mailto:hello@freezzz.xyz?subject=Custom%20development%20inquiry">Start a project</a>
+    </article>
+
+  </div>
+
+  <section class="how">
+    <h3>How buying works right now</h3>
+    <p>Online card checkout for this store is still being set up, so for the source bundle and custom
+    work, just email <a href="mailto:hello@freezzz.xyz">hello@freezzz.xyz</a> — you'll get a reply
+    within 24 hours with payment and delivery details. Morph AI and the AI Beginner Course can be
+    bought right away through the App Store and Xianyu links above.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex;flex-wrap:wrap;gap:12px 28px;padding:0">
+    <span>© Free Geek freezzz — one-person company</span>
+    <a href="https://freezzz.xyz">freezzz.xyz</a>
+    <a href="mailto:hello@freezzz.xyz">hello@freezzz.xyz</a>
+  </div>
+</footer>
+
+</body>
+</html>
